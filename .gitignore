@@ -1,0 +1,14 @@
+*.psd
+*.jfif
+*ORIGINAL*
+RAW*
+Winter logo original*
+bungalo000.jpg
+bungaloNOwires.jpg
+tailwind.js
+Thumbs.db
+.DS_Store
+*.tmp
+*.bak
+__pycache__/
+.qa_tmp/
